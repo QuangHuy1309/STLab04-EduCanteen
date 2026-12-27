@@ -1,0 +1,7 @@
+﻿mutant,thay đổi,số test FAIL,REQ phát hiện,kết quả
+M1,Tính line_total thiếu nhân quantity,2,REQ-08,KILLED
+M2,Hủy đơn không trả lại kho,3,REQ-11,KILLED
+M3,GET đơn không kiểm tra chủ sở hữu,1,REQ-10,KILLED
+M4,Khóa tài khoản sau 4 lần sai thay vì 3,1,REQ-04,KILLED
+M5,Cho phép limit = 21,1,REQ-01,KILLED
+M6,Xóa được món đang nằm trong đơn PENDING,1,REQ-07,KILLED

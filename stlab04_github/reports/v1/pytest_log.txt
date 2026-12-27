@@ -1,0 +1,86 @@
+.........FFF................F.........................F................. [ 50%]
+..........................F...F.F.........F....FFFF..........FF.FFF...   [100%]
+=================================== FAILURES ===================================
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_dishes.py:40: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_dishes.py:40: assert 500 == 422
+E   assert 500 == 422
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_dishes.py:40: assert 500 == 422
+E   assert True is False
+/content/stlab04_assignment/test_dishes.py:88: assert True is False
+E   assert 204 == 403
+     +  where 204 = <Response [204]>.status_code
+/content/stlab04_assignment/test_staff.py:85: assert 204 == 403
+E   assert 409 == 404
+     +  where 409 = <Response [409]>.status_code
+/content/stlab04_assignment/test_orders.py:75: assert 409 == 404
+E   assert (0, True) == (0, False)
+      
+      At index 1 diff: True != False
+      Use -v to get more diff
+/content/stlab04_assignment/test_orders.py:95: assert (0, True) == (0, False)
+E   assert (17, 1) == (20, 1)
+      
+      At index 0 diff: 17 != 20
+      Use -v to get more diff
+/content/stlab04_assignment/test_orders.py:108: assert (17, 1) == (20, 1)
+E   assert 200 == 403
+     +  where 200 = <Response [200]>.status_code
+/content/stlab04_assignment/test_orders.py:153: assert 200 == 403
+E   assert 500 == 409
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_orders.py:195: assert 500 == 409
+E   assert 500 == 409
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_orders.py:195: assert 500 == 409
+E   assert 200 == 409
+     +  where 200 = <Response [200]>.status_code
+/content/stlab04_assignment/test_orders.py:195: assert 200 == 409
+E   assert 200 == 409
+     +  where 200 = <Response [200]>.status_code
+/content/stlab04_assignment/test_orders.py:195: assert 200 == 409
+E   AssertionError: -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_orders.py:217: AssertionError: -> 500
+E   AssertionError: -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_orders.py:217: AssertionError: -> 500
+E   AssertionError: -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_orders.py:217: AssertionError: -> 500
+E   AssertionError: -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_orders.py:217: AssertionError: -> 500
+E   AssertionError: -> 500
+    assert 500 < 500
+     +  where 500 = <Response [500]>.status_code
+/content/stlab04_assignment/test_orders.py:217: AssertionError: -> 500
+- Generated html report: file:///content/stlab04_assignment/reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_param_returns_422[params3-limit]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_param_returns_422[params4-limit]
+FAILED test_dishes.py::TestReq01Pagination::test_negative_invalid_param_returns_422[params5-limit]
+FAILED test_dishes.py::TestReq03DishDetail::test_edge_available_follows_stock[8-False]
+FAILED test_staff.py::TestReq05StaffOnly::test_negative_student_token_returns_403[DELETE]
+FAILED test_orders.py::TestReq08CreateOrder::test_negative_unknown_dish_is_checked_before_stock
+FAILED test_orders.py::TestReq09Stock::test_edge_buy_all_stock_makes_dish_unavailable
+FAILED test_orders.py::TestReq09Stock::test_negative_partial_shortage_keeps_all_stock
+FAILED test_orders.py::TestReq11Cancel::test_negative_other_student_cannot_cancel
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_final_order_rejects_missing_status[empty-DONE]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_final_order_rejects_missing_status[empty-CANCELLED]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_final_order_rejects_missing_status[null-DONE]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_final_order_rejects_missing_status[null-CANCELLED]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[limit-abc]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[limit-empty]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[id-superscript]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[page-superscript]
+FAILED test_orders.py::TestReq12StatusAndContract::test_negative_bad_request_never_returns_5xx[id-5000-digits]
+18 failed, 124 passed in 4.20s
